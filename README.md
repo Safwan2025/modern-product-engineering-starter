@@ -1,5 +1,7 @@
 # Modern Product Engineering Starter
 
+> Part of Safwan Kher Allah's engineering portfolio → **[Portfolio Hub & interactive CV](https://safwan2025.github.io/full-stack-product-engineering-portfolio/ai/cv/)**
+
 A deliberately compact React + NestJS + PostgreSQL foundation that an engineer can understand in about five minutes.
 
 It includes one small vertical slice — a release-readiness review — to show request validation, a protected endpoint, domain logic, error handling and frontend states without hiding the structure behind a large feature set.
